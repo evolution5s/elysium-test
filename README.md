@@ -5,5 +5,5 @@ Hier darf die Seite den Standort nutzen und Karten aus dem Netz laden (anders al
 Im Erlebnis gibt es den eigenen Standort, die Live-Karte mit 3D und Fußwege vom OpenStreetMap-Router.
 Der Quelltext liegt im privaten Repository; hier liegt nur die fertige Seite `index.html`.
 
-Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Kacheln von OpenFreeMap. Fotos der Stationen von Wikimedia Commons,
-Urheber und Lizenz stehen jeweils unter dem Bild.
+Kartendaten © OpenStreetMap-Mitwirkende (ODbL), Kacheln von OpenFreeMap. Bilder von Wikimedia Commons,
+Urheber und Lizenz stehen am Bild und in der App unter Hilfe, Bildnachweise.
